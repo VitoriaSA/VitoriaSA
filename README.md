@@ -17,11 +17,8 @@ Tenho 26 anos e sou de Guarulhos-SP, formada em **ADS** pelo **IFSP** :mortar_bo
 ##
 
 ### :blue_heart: Stats
-<div>
-<a href="https://github.com/vitoriasa">
-<img loading="lazy" height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=vitoriasa&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-<img loading="lazy" height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=vitoriasa&layout=compact&langs_count=7&theme=tokyonight"/>
-</div>
+![VitoriaSA's GitHub stats](https://github-stats-extended.vercel.app/api?username=vitoriasa&show_icons=true&&hide=contribs&theme=tokyonight)
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=vitoriasa&layout=compact&theme=tokyonight)
 
 ### :blue_heart: Skils
 #### Principais :computer:
