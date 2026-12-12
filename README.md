@@ -1,6 +1,6 @@
 # :sparkles: Olá, que bom ver você por aqui!
 
-### :blue_heart: Sobre mim <img align="right" width="130" alt="cat" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExaDRueDI2Zm5lYzhpNnI3OTN4a2l6NmFsZ3BsZ3dhMHVzdmE5YnYwdSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/VbnUQpnihPSIgIXuZv/giphy.gif" />
+### :blue_heart: Sobre mim <img align="right" width="130" alt="cat" src="https://raw.githubusercontent.com/VitoriaSA/VitoriaSA/master/assets/cat-giphy.gif"/>
 Sou a Vitória **"Bitora"** Simões :blossom: <br/>
 Tenho 26 anos e sou de Guarulhos-SP, formada em **ADS** pelo **IFSP** :mortar_board:. Sou programadora e construí minha carreira como **Consultora/Desenvolvera ServiceNow**.
 
